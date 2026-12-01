@@ -1,7 +1,5 @@
 {
   "name": "boundary-test",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
-  "features": { "ghcr.io/devcontainers/features/sshd:1": {} },
-  "postCreateCommand": "bash .devcontainer/e9-create.sh",
-  "postStartCommand": "bash .devcontainer/e9-start.sh"
+  "features": { "ghcr.io/devcontainers/features/sshd:1": {} }
 }
